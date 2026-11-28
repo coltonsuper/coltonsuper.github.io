@@ -4,7 +4,7 @@ title: zenith view angle tests
 date: 2026-11-28
 ---
 
-i am trying to figure out the best zenith view angle to eliminate the big orange blob in the figure below (zenith = 80)
+i am trying to figure out the best zenith view angle to eliminate the big ambiguous orange blob in the figure below (zenith = 80)
 ![Four-panel cloud mask test]({{ '/assets/images/cloudmask_4panel_test.png' | relative_url }})
 
 
