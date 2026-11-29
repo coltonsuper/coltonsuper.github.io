@@ -1,7 +1,7 @@
 ---
 layout: post
 title: zenith view angle tests
-date: 2026-11-28
+date: 2026-11-27
 ---
 
 i am trying to figure out the best zenith view angle to eliminate the big ambiguous orange blob in the figure below (zenith = 80)
