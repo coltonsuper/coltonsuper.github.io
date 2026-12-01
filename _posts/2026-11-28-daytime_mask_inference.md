@@ -3,7 +3,7 @@ format: post
 title: first daytime mask inference
 date: 2026-11-28
 ---
-first inference on goes 18 data utilizing the v6 daytime cloudmask. this is bad. not sure whats going on, maybe i am applying the mask wrong? the big ambiguous orange blob is showing up in the output video and i am not sure why. i think the problem is either a result of the training or user error.
+first inference on goes 18 data utilizing the v6 daytime cloudmask. this is bad. not sure whats going on, maybe i am applying the mask wrong? the big ambiguous orange blob is showing up in the output video and i am not sure why. i think the problem is either a result of the training or user error. also there is an error that is causing an inference only in a small region on the domain. 
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe
