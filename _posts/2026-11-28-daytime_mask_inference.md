@@ -33,7 +33,7 @@ once done, exit the interactive node
 
 3. hop on interactive gpu node
 ```bash
-srun -p gpu -t 08:00:00 --gpus=1 -c 8 --mem=64G --pty /bin/bash
+srun -p gpu -w gypsum-gpu171 -t 02:00:00 --gpus=1 -c 8 --mem=48G --pty /bin/bash
 ```
 
 4. run inference
