@@ -9,8 +9,6 @@ python3 scripts/plot_mask_goes.py --satellite goes18 --frame /project/pi_nichola
 from previous tests, the zenith angle does not influnce the big orange ambigious blob, so i am now trying the min_glint_angle, but i am keeping the zenith to the default 80º
 
 ## 40º (default)
-i dont know why i didnt make this sooner, but this is a video of the masked band 14 bt. you can see the blob travel across the domain at the same time each day so it is 100% glint from the sun
-
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe
     src="https://www.youtube-nocookie.com/embed/PeeJm6YALrw"
@@ -50,6 +48,3 @@ python scripts/run_mask.py --satellite goes18 --indir /project/pi_nicholas_pizzo
 ```bash
 python scripts/run_mask.py --satellite goes18 --indir /project/pi_nicholas_pizzo_uri_edu/colton_goflow/goes --outdir /project/pi_nicholas_pizzo_uri_edu/colton_goflow/goes/cloudmask --start 20241003_0000 --end 20241003_2350 --night-mask operational --workers 16 --min-glint-angle 20 --overwrite
 ```
-
-## conclusion
-adjusting the min-glint 
