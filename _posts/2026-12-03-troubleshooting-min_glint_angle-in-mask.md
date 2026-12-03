@@ -1,6 +1,6 @@
 ---
 format: post
-title: cloudmask min_glint_angle tests
+title: cloudmask min-glint-angle tests
 date: 2026-12-03
 ---
 
