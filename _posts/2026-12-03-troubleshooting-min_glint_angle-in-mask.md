@@ -4,8 +4,6 @@ title: cloudmask min_glint_angle tests
 date: 2026-12-03
 ---
 
-python3 scripts/plot_mask_goes.py --satellite goes18 --frame /project/pi_nicholas_pizzo_uri_edu/colton_goflow/goes/goes18_20241003_2000.nc --extent -170 -110 -5 15 --max-view-zenith 80 --out /project/pi_nicholas_pizzo_uri_edu/colton_goflow/goes/plots/
-
 from previous tests, the zenith angle does not influnce the big orange ambigious blob, so i am now trying the min_glint_angle, but i am keeping the zenith to the default 80º
 
 ## 40º (default)
